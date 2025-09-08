@@ -1,0 +1,75 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  font-family: "Shadows Into Light", serif;
+  background-color: rgba(255, 255, 255);
+  color: rgb(45, 52, 54);
+
+  /* this will set dotted background */
+  background-image: radial-gradient(
+    circle at center,
+    rgb(178, 190, 195) 0.05rem,
+    transparent 0
+  );
+  /* background size, the bigger the background, the less number of dots  */
+  background-size: 2rem 2rem;
+  padding: 20px;
+  padding-bottom: 80px;
+
+  height: auto;
+  min-height: 500px;
+
+  width: 90%;
+  max-width: 700px;
+
+  border-radius: 15px;
+  box-shadow: 5px 5px 20px rgb(36, 36, 36, 0.7);
+  position: relative;
+}
+
+.top h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+input,
+button {
+  font-family: "Shadows Into Light", serif;
+  color: rgb(45, 52, 54);
+}
+
+input {
+  font-size: 2rem;
+
+  border: none;
+  border-bottom: dashed;
+  border-color: rgb(250, 177, 160);
+  width: 225px;
+  background-color: rgb(255, 255, 255, 0);
+  padding: 0 15px;
+}
+
+input:focus {
+  outline: solid 2px rgb(255, 165, 2, 0.7);
+
+  border-radius: 2px;
+  outline-offset: 1px;
+}
+
+.container ul {
+  text-align: left;
+  margin-top: 20px;
+}
+
+li {
+  font-size: 1.5rem;
+}
+
+li span {
+  font-size: 2rem;
+}

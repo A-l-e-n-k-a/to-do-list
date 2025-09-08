@@ -1,0 +1,30 @@
+.container button {
+  font-size: 1.7rem;
+  padding: 5px 20px;
+  margin-left: 20px;
+  border-radius: 5px;
+  border: rgb(45, 52, 54) solid 2px;
+}
+
+.container button:hover {
+  background-color: rgb(250, 177, 160, 0.5);
+
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+/* button {
+  margin: 0 auto;
+} */
+
+.bottom {
+  margin-top: 70px;
+  width: 80%;
+}
+
+.bottom {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  bottom: 20px;
+}
